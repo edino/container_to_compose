@@ -2,8 +2,8 @@
 # Copyright © 2024 Edino De Souza
 # Author: Edino De Souza
 # Contact: edino@example.com
-# Repository: https://github.com/edino/container_to_compose_generator
-# License: GNU General Public License v3.0 - https://github.com/edino/container_to_compose_generator/blob/main/LICENSE
+# Repository: https://github.com/edino/container_to_compose
+# License: GNU General Public License v3.0 - https://github.com/edino/container_to_compose/blob/main/LICENSE
 # This file is part of Container to Compose Generator.
 # Version: 1.0.0
 
@@ -24,11 +24,11 @@
 # 1. Install Python 3, Docker Python library, and PyYAML library using:
 #    pip install docker pyyaml
 # 2. Download the script using:
-#    curl -sLo /tmp/container_to_compose_generator.py https://raw.githubusercontent.com/edino/container_to_compose_generator/main/container_to_compose_generator.py
+#    curl -sLo /tmp/container_to_compose_generator.py https://raw.githubusercontent.com/edino/container_to_compose/main/container_to_compose_generator.py
 # 3. Run the script using:
 #    sudo python3 /tmp/container_to_compose_generator.py
 # or
-#    curl -s https://raw.githubusercontent.com/edino/container_to_compose_generator/main/container_to_compose_generator.py | python3 -
+#    curl -s https://raw.githubusercontent.com/edino/container_to_compose/main/container_to_compose_generator.py | python3 -
 
 # Tested on: Ubuntu 20.04, Python 3.8.5, Docker 20.10.8
 
